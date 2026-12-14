@@ -1,0 +1,11 @@
+ad = input("Adınız: ")
+sinif = input("Sınıfınız: ")
+sevdigi_ders = input("En sevdiğiniz ders: ")
+
+print("=" * 32)
+print("Ad", ad, sep=": ")
+print(f"Sınıf: {sinif} | Sevdiği ders: {sevdigi_ders}")
+print("Python", "Kod", "Asistan", sep=" > ")
+print("Kartvizit hazırlanıyor", end="...")
+print("Tamam!")
+print("=" * 32)
